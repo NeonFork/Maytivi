@@ -1,0 +1,40 @@
+{
+"updatedAt": "2026-12-15",
+"channels": [
+{
+"number": 1,
+"name": "TRT 1",
+"logo": "https://upload.wikimedia.org/wikipedia/commons/3/31/TRT_1_logo_%282020-2021%29.svg",
+"category": "Türk",
+"url": "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+},
+{
+"number": 2,
+"name": "AZTV1",
+"logo": "https://static.wikia.nocookie.net/tvpedia/images/a/a2/AzTV_1_%28%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD%29_%282026-%D0%BD.%D0%B2.%29.png/revision/latest?cb=20261208133042&path-prefix=ru",
+"category": "Xəbər",
+"url": "https://operativmm.az/tvs/az/stream9/stream.m3u8"
+},
+{
+"number": 3,
+"name": "AZTV1 (Test)",
+"logo": "https://static.wikia.nocookie.net/tvpedia/images/a/a2/AzTV_1_%28%D0%90%D0%B7%D0%B5%D1%80%D0%B1%D0%B0%D0%B9%D0%B4%D0%B6%D0%B0%D0%BD%29_%282026-%D0%BD.%D0%B2.%29.png/revision/latest?cb=20261208133042&path-prefix=ru",
+"category": "Xəbər",
+"url": "https://str.yodacdn.net/azertv/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiNS4xNzguMTAuODUiLCJ1YWgiOiIzODdhZTdhZWYwZmYyY2I4IiwiaWF0IjoxNzk3MTY2NTg5LCJleHAiOjE3OTcxNjgzODksImp0aSI6ImVmN2RiZGIzOTZmZmQzMzIifQ.vSLML68TQTdbhI2k8BJV47CVm_6uSp8nBct2fqY8GBc"
+},
+{
+"number": 4,
+"name": "Spor Canlı Akış",
+"logo": "",
+"category": "Spor",
+"url": "https://moctobpltc-i.akamaihd.net/hls/live/571329/eight/playlist.m3u8"
+},
+{
+"number": 5,
+"name": "Sinema HD",
+"logo": "",
+"category": "Sinema",
+"url": "https://demo.unified-streaming.com/k8s/features/stable/video/tears-of-steel/tears-of-steel.ism/.m3u8"
+}
+]
+}
