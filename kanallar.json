@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-17",
   "channels": [
     {
       "number": 1,
@@ -237,7 +237,7 @@
       "name": "NOW TV",
       "logo": "https://neonfork.github.io/Maytivi/now.png",
       "category": "Kanal",
-      "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv.m3u8"
+      "url": "https://nowtv-live-ad.ercdn.net/nowtv/nowtv_720p.m3u8?e=1797565306&st=mPqpweHi1U2gnwQyBtoy-Q"
     },
     {
       "number": 35,
@@ -252,6 +252,34 @@
       "logo": "https://neonfork.github.io/Maytivi/trt1.png",
       "category": "Kanal",
       "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8"
+    },
+    {
+      "number": 37,
+      "name": "A2TV",
+      "logo": "https://neonfork.github.io/Maytivi/a2.png",
+      "category": "Kanal",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8"
+    },
+    {
+      "number": 38,
+      "name": "A Spor TV",
+      "logo": "https://neonfork.github.io/Maytivi/aspor.png",
+      "category": "Kanal",
+      "url": "https://trkvz.daioncdn.net/aspor/aspor_1080p.m3u8?e=1797553286&st=u0TwzyRl9OjZcc-x2TLo5w&sid=90cyh059i2fm&app=45f847c4-04e8-419a-a561-2ebf87084765&ce=3"
+    },
+    {
+      "number": 39,
+      "name": "ATV",
+      "logo": "https://neonfork.github.io/Maytivi/atvtr.png",
+      "category": "Kanal",
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8"
+    },
+    {
+      "number": 40,
+      "name": "DHA TV",
+      "logo": "https://neonfork.github.io/Maytivi/dhatv.png",
+      "category": "Kanal",
+      "url": "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8"
     }
   ]
 }
