@@ -277,7 +277,7 @@
     {
       "number": 40,
       "name": "DHA TV",
-      "logo": "https://neonfork.github.io/Maytivi/dhatv.png",
+      "logo": "https://neonfork.github.io/Maytivi/dha.png",
       "category": "Kanal",
       "url": "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8"
     },
@@ -297,7 +297,7 @@
     },
     {
       "number": 43,
-      "name": "Рен ТВ",
+      "name": "РЕН ТВ",
       "logo": "https://neonfork.github.io/Maytivi/ren.png",
       "category": "Kanal",
       "url": "https://s.ontivi.net/KBU-cSHcX4jErFxHsL3FEg/543/1797535336/index.m3u8"
@@ -308,6 +308,13 @@
       "logo": "https://neonfork.github.io/Maytivi/ros1.png",
       "category": "Kanal",
       "url": "https://s.ontivi.net/nFEEE5C1JFReNqzTPd0WAg/544/1797535536/index.m3u8"
+    },
+    {
+      "number": 45,
+      "name": "НТВ",
+      "logo": "https://neonfork.github.io/Maytivi/ntv.png",
+      "category": "Kanal",
+      "url": "https://s.viks.tv/yBoTsPCQCltEnRv_YGv9zQ/537/1797535210/index.m3u8"
     }
   ]
 }
