@@ -6,7 +6,7 @@
       "name": "AZTV1",
       "logo": "https://neonfork.github.io/Maytivi/aztv1.png",
       "category": "Xəbər",
-      "url": "https://str.yodacdn.net/azertv/tracks-v1a1/mono.ts.m3u8?token=eyJ2IjoyLCJzaXRlIjoieW9kYSIsImlwIjoiNS4xNzguMTAuODUiLCJ1YWgiOiIzODdhZTdhZWYwZmYyY2I4IiwiaWF0IjoxNzk3MTY2NTg5LCJleHAiOjE3OTcxNjgzODksImp0aSI6ImVmN2RiZGIzOTZmZmQzMzIifQ.vSLML68TQTdbhI2k8BJV47CVm_6uSp8nBct2fqY8GBc"
+      "url": "https://operativmm.az/tvs/az/stream9/stream.m3u8"
     },
     {
       "number": 2,
@@ -280,6 +280,34 @@
       "logo": "https://neonfork.github.io/Maytivi/dhatv.png",
       "category": "Kanal",
       "url": "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8"
+    },
+    {
+      "number": 41,
+      "name": "Первый Канал",
+      "logo": "https://neonfork.github.io/Maytivi/perviy.png",
+      "category": "Kanal",
+      "url": "https://s.viks.tv/RykUHWq_roMEFOgfQGp4CA/540/1797534570/index.m3u8"
+    },
+    {
+      "number": 42,
+      "name": "ТНТ TV",
+      "logo": "https://neonfork.github.io/Maytivi/tnt.png",
+      "category": "Kanal",
+      "url": "https://s.viks.tv/VDgBjygGteGwbcsLbjjxAw/547/1797535291/index.m3u8"
+    },
+    {
+      "number": 43,
+      "name": "Рен ТВ",
+      "logo": "https://neonfork.github.io/Maytivi/ren.png",
+      "category": "Kanal",
+      "url": "https://s.ontivi.net/KBU-cSHcX4jErFxHsL3FEg/543/1797535336/index.m3u8"
+    },
+    {
+      "number": 44,
+      "name": "Россия-1 TV",
+      "logo": "https://neonfork.github.io/Maytivi/ros1.png",
+      "category": "Kanal",
+      "url": "https://s.ontivi.net/nFEEE5C1JFReNqzTPd0WAg/544/1797535536/index.m3u8"
     }
   ]
 }
