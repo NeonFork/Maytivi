@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "channels": [
     {
       "number": 1,
@@ -241,80 +241,136 @@
     },
     {
       "number": 35,
+      "name": "Kanal D",
+      "logo": "",
+      "category": "Kanal",
+      "url": "http://38.250.174.39:8199/play/a03r/index.m3u8"
+    },
+    {
+      "number": 36,
       "name": "ATV",
       "logo": "https://neonfork.github.io/Maytivi/atvtr.png",
       "category": "Kanal",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8"
     },
     {
-      "number": 36,
+      "number": 37,
       "name": "A2TV",
       "logo": "https://neonfork.github.io/Maytivi/a2.png",
       "category": "Kanal",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8"
     },
     {
-      "number": 37,
+      "number": 38,
       "name": "A Spor TV",
       "logo": "https://neonfork.github.io/Maytivi/aspor.png",
       "category": "Kanal",
       "url": "https://trkvz.daioncdn.net/aspor/aspor_1080p.m3u8?e=1797553286&st=u0TwzyRl9OjZcc-x2TLo5w&sid=90cyh059i2fm&app=45f847c4-04e8-419a-a561-2ebf87084765&ce=3"
     },
     {
-      "number": 38,
+      "number": 39,
       "name": "DHA TV",
       "logo": "https://neonfork.github.io/Maytivi/dha.png",
       "category": "Kanal",
       "url": "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8"
     },
     {
-      "number": 39,
+      "number": 40,
       "name": "Kanal 12",
       "logo": "https://neonfork.github.io/Maytivi/oniki.png",
       "category": "Kanal",
       "url": "https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8"
     },
     {
-      "number": 40,
+      "number": 41,
       "name": "AnewZ TV",
       "logo": "https://neonfork.github.io/Maytivi/anew.png",
       "category": "Kanal",
       "url": "https://vs3532.vcdn.biz/86c8b999c27bbd96732ab97cd69a3d04_megogo/live/hls/b/700_2490_4000/u_sid/0/o/210195051/rsid/95263281-9710-4297-a8de-1c4a0c287594/u_uid/0/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/5.178.10.85*asn/u_srvc/84416/u_did/web_697d878669e71c20139926cb7793ee6121d325edb4af9708e4d907ceab7c5f34/type.live/chunklist-sid4038701599820487737-b4000000.m3u8"
     },
     {
-      "number": 41,
+      "number": 42,
       "name": "Первый Канал",
       "logo": "https://neonfork.github.io/Maytivi/perviy.png",
       "category": "Kanal",
       "url": "https://s.viks.tv/RykUHWq_roMEFOgfQGp4CA/540/1797534570/index.m3u8"
     },
     {
-      "number": 42,
+      "number": 43,
       "name": "РЕН ТВ",
       "logo": "https://neonfork.github.io/Maytivi/ren.png",
       "category": "Kanal",
       "url": "https://s.ontivi.net/KBU-cSHcX4jErFxHsL3FEg/543/1797535336/index.m3u8"
     },
     {
-      "number": 43,
+      "number": 44,
       "name": "ТНТ TV",
       "logo": "https://neonfork.github.io/Maytivi/tnt.png",
       "category": "Kanal",
       "url": "https://s.viks.tv/VDgBjygGteGwbcsLbjjxAw/547/1797535291/index.m3u8"
     },
     {
-      "number": 44,
+      "number": 45,
       "name": "Россия-1 TV",
       "logo": "https://neonfork.github.io/Maytivi/ros1.png",
       "category": "Kanal",
       "url": "https://s.ontivi.net/nFEEE5C1JFReNqzTPd0WAg/544/1797535536/index.m3u8"
     },
     {
-      "number": 45,
+      "number": 46,
       "name": "НТВ",
       "logo": "https://neonfork.github.io/Maytivi/ntv.png",
       "category": "Kanal",
       "url": "https://s.viks.tv/yBoTsPCQCltEnRv_YGv9zQ/537/1797535210/index.m3u8"
+    },
+    {
+      "number": 47,
+      "name": "viju TV1000",
+      "logo": "https://neonfork.github.io/Maytivi/vijmin.png",
+      "category": "Kanal",
+      "url": "https://s.viks.tv/ju1xKZcyrDzwIca6zoP0VA/137/1797562995/index.m3u8"
+    },
+    {
+      "number": 48,
+      "name": "viju Explore TV",
+      "logo": "https://neonfork.github.io/Maytivi/vijex.png",
+      "category": "Kanal",
+      "url": "https://s.ontivi.net/mMmsd8wWfEJcvzAqoGG5Kw/109/1797550276/index.m3u8"
+    },
+    {
+      "number": 49,
+      "name": "viju Nature TV",
+      "logo": "https://neonfork.github.io/Maytivi/vijnat.png",
+      "category": "Kanal",
+      "url": "https://s.viks.tv/1jysK5hFsLTXI-z4CSwPKQ/110/1797551554/index.m3u8"
+    },
+    {
+      "number": 50,
+      "name": "Домашний TV",
+      "logo": "https://neonfork.github.io/Maytivi/domasniy.png",
+      "category": "Kanal",
+      "url": "https://s.ontivi.net/IIB3qNAdkb8mIy8zyh_b-A/561/1797554593/index.m3u8"
+    },
+    {
+      "number": 51,
+      "name": "ТВЦ",
+      "logo": "https://neonfork.github.io/Maytivi/tevetse.png",
+      "category": "Kanal",
+      "url": "https://s.ontivi.net/LcvDjkFG9zqzaWPMEY-n1A/548/1797556070/index.m3u8"
+    },
+    {
+      "number": 52,
+      "name": "Кинопоказ",
+      "logo": "https://neonfork.github.io/Maytivi/kinopokaz.png",
+      "category": "Kanal",
+      "url": "https://s.ontivi.net/2cc8sOloLNsiKANEL7nQyg/161/1797556898/index.m3u8"
+    },
+    {
+      "number": 53,
+      "name": "СТС",
+      "logo": "https://neonfork.github.io/Maytivi/ctc.png",
+      "category": "Kanal",
+      "url": "https://s.viks.tv/HOK9wVpB20rDaggzSzN_Gg/591/1797565583/index.m3u8"
     }
   ]
 }
