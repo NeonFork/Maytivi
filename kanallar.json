@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-19",
   "channels": [
     {
       "number": 1,
@@ -230,7 +230,7 @@
       "name": "NOW TV",
       "logo": "https://neonfork.github.io/Maytivi/now.png",
       "category": "Kanal",
-      "url": "http://116.202.238.88/FOXTV_TR/index.m3u8"
+      "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8"
     },
     {
       "number": 34,
@@ -251,7 +251,7 @@
       "name": "ATV",
       "logo": "https://neonfork.github.io/Maytivi/atvtr.png",
       "category": "Kanal",
-      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_1080p.m3u8"
+      "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8"
     },
     {
       "number": 37,
@@ -360,17 +360,87 @@
     },
     {
       "number": 52,
-      "name": "Кинопоказ",
+      "name": "Кинопоказ TV",
       "logo": "https://neonfork.github.io/Maytivi/kinopokaz.png",
       "category": "Kanal",
       "url": "https://s.ontivi.net/2cc8sOloLNsiKANEL7nQyg/161/1797556898/index.m3u8"
     },
     {
       "number": 53,
-      "name": "СТС",
+      "name": "СТС TV",
       "logo": "https://neonfork.github.io/Maytivi/ctc.png",
       "category": "Kanal",
       "url": "https://s.viks.tv/HOK9wVpB20rDaggzSzN_Gg/591/1797565583/index.m3u8"
+    },
+    {
+      "number": 54,
+      "name": "TV8",
+      "logo": "https://neonfork.github.io/Maytivi/tv8.png",
+      "category": "Kanal",
+      "url": "https://yayin2.canlitv.fun/live/tv-8.stream/playlist.m3u8?hash=8129e9024ccda41023c1580eb594bff1"
+    },
+    {
+      "number": 55,
+      "name": "Show TV",
+      "logo": "https://neonfork.github.io/Maytivi/show.png",
+      "category": "Kanal",
+      "url": "https://yayin2.canlitv.fun/live/showtv.stream/playlist.m3u8?hash=8129e9024ccda41023c1580eb594bff1"
+    },
+    {
+      "number": 56,
+      "name": "Star TV",
+      "logo": "https://neonfork.github.io/Maytivi/star.png",
+      "category": "Kanal",
+      "url": "https://dygvideo.dygdigital.com/live/hls/startv4puhu?m3u8"
+    },
+    {
+      "number": 57,
+      "name": "Kanal7",
+      "logo": "https://neonfork.github.io/Maytivi/kanal7.png",
+      "category": "Kanal",
+      "url": "https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8"
+    },
+    {
+      "number": 58,
+      "name": "ShowMax TV",
+      "logo": "https://neonfork.github.io/Maytivi/showmax.png",
+      "category": "Kanal",
+      "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax_1080p.m3u8"
+    },
+    {
+      "number": 59,
+      "name": "NTV",
+      "logo": "https://neonfork.github.io/Maytivi/ntvtr.png",
+      "category": "Kanal",
+      "url": "https://dogusdyg-ntv.lg.mncdn.com/dogusdyg_ntv/live_1080p5000000kbps/index.m3u8?st=ybdCgaIFXxr9Xk5zTUKucw&e=1797717499"
+    },
+    {
+      "number": 60,
+      "name": "Ə TV",
+      "logo": "https://neonfork.github.io/Maytivi/etv.png",
+      "category": "Kanal",
+      "url": "https://nue01-edge03.itdc.ge/maestro/index.m3u8?token=XCPRj-0GBoGkAEbCTE6KLUlOwN9hXUEGftFTJ6Eem7CEQifjzWJA0YfwNQQf6a1vHEuFZwLz54-QO72kZDkXZkQq2342lHwes5--wnrMNjrnTiGTJT7EJVssHVls1IxYzCA8Ajc35YaTLId9UYQMUydkHB0VvgYI1-HcDEVBDqOBWXCCPjjzbC_dnhrHg3BaBcqprTiu0dliIgkcgkkKiDKwoLV7tgu98v6U2Q6Uk_2Dms5EF94RO_kqnGGuNgit"
+    },
+    {
+      "number": 61,
+      "name": "Koza TV",
+      "logo": "https://neonfork.github.io/Maytivi/koza.png",
+      "category": "Kanal",
+      "url": "https://proxy.hdtvcanli.com/http://boxfil.canlitvplayer.com:9090/TR/kozatv-tr/tracks-v1a1/mono.m3u8?token=filbox_oztnvqmfK83KS"
+    },
+    {
+      "number": 62,
+      "name": "TV4",
+      "logo": "https://neonfork.github.io/Maytivi/tv4.png",
+      "category": "Kanal",
+      "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8?hash=8129e9024ccda41023c1580eb594bff1"
+    },
+    {
+      "number": 63,
+      "name": "TV2",
+      "logo": "https://neonfork.github.io/Maytivi/tv2.png",
+      "category": "Kanal",
+      "url": ""
     }
   ]
 }
