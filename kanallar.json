@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19",
+  "updatedAt": "2026-12-22",
   "channels": [
     {
       "number": 1,
@@ -13,7 +13,7 @@
       "name": "Xəzər TV",
       "logo": "https://neonfork.github.io/Maytivi/xezer.png",
       "category": "Kanal",
-      "url": "https://operativmm.az/tvs/xezer/stream/stream.m3u8"
+      "url": "https://yayin2.canlitv.fun/live/xezertv.stream/playlist.m3u8?hash=8129e9024ccda41023c1580eb594bff1"
     },
     {
       "number": 3,
@@ -52,503 +52,468 @@
     },
     {
       "number": 8,
-      "name": "ARB Günəş",
-      "logo": "https://neonfork.github.io/Maytivi/gunes.png",
-      "category": "Kanal",
-      "url": "https://yayin2.canlitv.fun/live/arbgunes.stream/playlist.m3u8?hash=7f7ab2bde2851dd380d9f0be4fd26724"
-    },
-    {
-      "number": 9,
       "name": "AZTV1",
       "logo": "https://neonfork.github.io/Maytivi/aztv1.png",
       "category": "Xəbər",
       "url": "https://operativmm.az/tvs/az/stream9/stream.m3u8"
     },
     {
-      "number": 10,
+      "number": 9,
       "name": "AZTV2",
       "logo": "https://neonfork.github.io/Maytivi/aztv2.png",
       "category": "Kanal",
       "url": "https://yayin2.canlitv.fun/live/medeniyettv.stream/playlist.m3u8?hash=7f7ab2bde2851dd380d9f0be4fd26724"
     },
     {
-      "number": 11,
+      "number": 10,
       "name": "AZTV İdman",
       "logo": "https://neonfork.github.io/Maytivi/aztvidman.png",
       "category": "Kanal",
       "url": "https://yayin2.canlitv.fun/live/idmantv.stream/playlist.m3u8?hash=f097c368ebb1fa03efb90bc3ddad4127"
     },
     {
-      "number": 12,
+      "number": 11,
       "name": "Real TV",
       "logo": "https://neonfork.github.io/Maytivi/real.png",
       "category": "Kanal",
       "url": "https://operativmm.az/tvs/realtv/stream2/stream.m3u8"
     },
     {
-      "number": 13,
+      "number": 12,
       "name": "CBC Sport TV",
       "logo": "https://neonfork.github.io/Maytivi/cbcsport.png",
       "category": "Kanal",
       "url": "https://cbcsports-live.lg.mncdn.com/cbcsports_live/cbcsports/playlist.m3u8"
     },
     {
-      "number": 14,
+      "number": 13,
       "name": "CBC TV",
       "logo": "https://neonfork.github.io/Maytivi/cbc.png",
       "category": "Kanal",
       "url": "https://yayin2.canlitv.fun/live/cbc.stream/playlist.m3u8?hash=7f7ab2bde2851dd380d9f0be4fd26724"
     },
     {
-      "number": 15,
+      "number": 14,
       "name": "Dünya TV",
       "logo": "https://neonfork.github.io/Maytivi/dunyatv.png",
       "category": "Kanal",
       "url": "https://stream.dunyatv.az/live/dunyatv.m3u8"
     },
     {
-      "number": 16,
+      "number": 15,
       "name": "Kanal S",
       "logo": "https://neonfork.github.io/Maytivi/kanals.png",
       "category": "Kanal",
       "url": "https://lives.atv.az:5443/KANAL-S/streams/kanals.m3u8"
     },
     {
-      "number": 17,
+      "number": 16,
       "name": "GünAz TV",
       "logo": "https://neonfork.github.io/Maytivi/gunaztv.png",
       "category": "Kanal",
       "url": "https://tv.gunaz.tv/hls/live.m3u8"
     },
     {
-      "number": 18,
+      "number": 17,
       "name": "AzStar TV",
       "logo": "https://neonfork.github.io/Maytivi/azstartv.png",
       "category": "Kanal",
       "url": "https://live.livestreamtv.ca/azstar/amlst:azstar/tracks-v1a1/mono.m3u8"
     },
     {
-      "number": 19,
+      "number": 18,
       "name": "Fərrux TV",
       "logo": "https://neonfork.github.io/Maytivi/ferrux.png",
       "category": "Kanal",
       "url": "https://stream.ftv.az/live/ftv.m3u8"
     },
     {
-      "number": 20,
+      "number": 19,
       "name": "Live TV AZ",
       "logo": "https://neonfork.github.io/Maytivi/livetvaz.png",
       "category": "Kanal",
       "url": "https://tv.mobyservice.ru/livetv-web/tracks-v1a1/mono.m3u8"
     },
     {
-      "number": 21,
+      "number": 20,
       "name": "Naxçıvan TV",
       "logo": "https://neonfork.github.io/Maytivi/nahcivan.png",
       "category": "Kanal",
       "url": "https://yayin2.canlitv.fun/live/nahcivan.stream/playlist.m3u8?hash=7f7ab2bde2851dd380d9f0be4fd26724"
     },
     {
-      "number": 22,
+      "number": 21,
       "name": "EL TV",
       "logo": "https://neonfork.github.io/Maytivi/eltv.png",
       "category": "Kanal",
       "url": "https://live.eltv.az/live/eltv/chunklist_w697971266.m3u8"
     },
     {
-      "number": 23,
+      "number": 22,
       "name": "APA TV",
       "logo": "https://neonfork.github.io/Maytivi/apa.png",
       "category": "Kanal",
       "url": "http://stream.apa.tv/apastream/index.m3u8"
     },
     {
-      "number": 24,
+      "number": 23,
       "name": "Balacan TV",
       "logo": "https://neonfork.github.io/Maytivi/bala.png",
       "category": "Kanal",
       "url": "https://v2.catcast.tv/content/50634/seg-25745099-v1-a1/index.m3u8"
     },
     {
-      "number": 25,
+      "number": 24,
       "name": "Şirvan TV",
       "logo": "https://neonfork.github.io/Maytivi/sirone.png",
       "category": "Kanal",
       "url": "https://a8.radyotelekom.com.tr/p/3326/hybrid/play.m3u8"
     },
     {
-      "number": 26,
+      "number": 25,
       "name": "Son Ümid TV",
       "logo": "https://neonfork.github.io/Maytivi/sonumid.png",
       "category": "Kanal",
       "url": "https://cdn-sonumidtv.yayin.com.tr/sonumidtv/sonumidtv/chunklist.m3u8"
     },
     {
-      "number": 27,
+      "number": 26,
       "name": "Vilayət TV",
       "logo": "https://neonfork.github.io/Maytivi/vilayet.png",
       "category": "Kanal",
       "url": "https://nl.livekadeh.com/hls2/vilayet.m3u8"
     },
     {
-      "number": 28,
+      "number": 27,
       "name": "Kanal 165 Music",
       "logo": "https://neonfork.github.io/Maytivi/165.png",
       "category": "Kanal",
       "url": "https://v2.catcast.tv/content/47437/seg-25409996-v1-a1/index.m3u8"
     },
     {
-      "number": 29,
+      "number": 28,
       "name": "Ayaz TV",
       "logo": "https://neonfork.github.io/Maytivi/ayaztv.png",
       "category": "Kanal",
       "url": "https://janya-ayaztv.vgcdn.net/ptnr-WebApp/title-Ayaz_TV/v1/vglive-sk-934820/1080p/1080p.m3u8"
     },
     {
-      "number": 30,
+      "number": 29,
       "name": "Music Azerbaijan TV",
       "logo": "",
       "category": "Kanal",
       "url": "https://cdn-sinematv.yayin.com.tr/sinematv/sinematv/playlist.m3u8"
     },
     {
-      "number": 31,
+      "number": 30,
       "name": "Now Music AZ",
       "logo": "",
       "category": "Kanal",
       "url": "https://v2.catcast.tv/content/48694/seg-25410024-v1-a1/index.m3u8"
     },
     {
-      "number": 32,
+      "number": 31,
       "name": "Ulduz Music TV",
       "logo": "https://neonfork.github.io/Maytivi/ulduz.png",
       "category": "Kanal",
       "url": "https://v2.catcast.tv/content/50265/seg-25409976-v1-a1/index.m3u8"
     },
     {
-      "number": 33,
+      "number": 32,
       "name": "NOW TV",
       "logo": "https://neonfork.github.io/Maytivi/now.png",
       "category": "Kanal",
       "url": "https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8"
     },
     {
-      "number": 34,
+      "number": 33,
       "name": "TRT1",
       "logo": "https://neonfork.github.io/Maytivi/trt1.png",
       "category": "Kanal",
       "url": "https://tv-trt1.medya.trt.com.tr/master.m3u8"
     },
     {
-      "number": 35,
+      "number": 34,
       "name": "Kanal D",
       "logo": "https://neonfork.github.io/Maytivi/kanald.png",
       "category": "Kanal",
       "url": "https://yayin2.canlitv.fun/live/kanald.stream/playlist.m3u8?hash=8129e9024ccda41023c1580eb594bff1"
     },
     {
-      "number": 36,
+      "number": 35,
       "name": "ATV",
       "logo": "https://neonfork.github.io/Maytivi/atvtr.png",
       "category": "Kanal",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/atv/atv_360p.m3u8"
     },
     {
-      "number": 37,
+      "number": 36,
       "name": "A2TV",
       "logo": "https://neonfork.github.io/Maytivi/a2.png",
       "category": "Kanal",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/a2tv/a2tv.m3u8"
     },
     {
-      "number": 38,
+      "number": 37,
       "name": "A Spor TV",
       "logo": "https://neonfork.github.io/Maytivi/aspor.png",
       "category": "Kanal",
       "url": "https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8"
     },
     {
-      "number": 39,
+      "number": 38,
       "name": "DHA TV",
       "logo": "https://neonfork.github.io/Maytivi/dha.png",
       "category": "Kanal",
       "url": "https://603c568fccdf5.streamlock.net/live/dhaweb1_C5efC/playlist.m3u8"
     },
     {
-      "number": 40,
+      "number": 39,
       "name": "Kanal 12",
       "logo": "https://neonfork.github.io/Maytivi/oniki.png",
       "category": "Kanal",
       "url": "https://live.artidijitalmedya.com/artidijital_kanal12/kanal12/playlist.m3u8"
     },
     {
-      "number": 41,
+      "number": 40,
       "name": "AnewZ TV",
       "logo": "https://neonfork.github.io/Maytivi/anew.png",
       "category": "Kanal",
       "url": "https://vs3532.vcdn.biz/86c8b999c27bbd96732ab97cd69a3d04_megogo/live/hls/b/700_2490_4000/u_sid/0/o/210195051/rsid/95263281-9710-4297-a8de-1c4a0c287594/u_uid/0/u_vod/0/u_device/cms_html5/u_devicekey/_site/lip/5.178.10.85*asn/u_srvc/84416/u_did/web_697d878669e71c20139926cb7793ee6121d325edb4af9708e4d907ceab7c5f34/type.live/chunklist-sid4038701599820487737-b4000000.m3u8"
     },
     {
-      "number": 42,
+      "number": 41,
       "name": "Первый Канал",
       "logo": "https://neonfork.github.io/Maytivi/perviy.png",
       "category": "Kanal",
       "url": "https://s.viks.tv/RykUHWq_roMEFOgfQGp4CA/540/1797534570/index.m3u8"
     },
     {
-      "number": 43,
+      "number": 42,
       "name": "РЕН ТВ",
       "logo": "https://neonfork.github.io/Maytivi/ren.png",
       "category": "Kanal",
       "url": "https://s.ontivi.net/KBU-cSHcX4jErFxHsL3FEg/543/1797535336/index.m3u8"
     },
     {
-      "number": 44,
+      "number": 43,
       "name": "ТНТ TV",
       "logo": "https://neonfork.github.io/Maytivi/tnt.png",
       "category": "Kanal",
-      "url": "https://s.viks.tv/VDgBjygGteGwbcsLbjjxAw/547/1797535291/index.m3u8"
+      "url": "https://streaming.thestream.cyou/live/38-req_offset_28000000-req_window_0k_v5.m3u8"
     },
     {
-      "number": 45,
+      "number": 44,
       "name": "Россия-1 TV",
       "logo": "https://neonfork.github.io/Maytivi/ros1.png",
       "category": "Kanal",
       "url": "https://s.ontivi.net/nFEEE5C1JFReNqzTPd0WAg/544/1797535536/index.m3u8"
     },
     {
-      "number": 46,
+      "number": 45,
       "name": "НТВ",
       "logo": "https://neonfork.github.io/Maytivi/ntv.png",
       "category": "Kanal",
       "url": "https://s.viks.tv/yBoTsPCQCltEnRv_YGv9zQ/537/1797535210/index.m3u8"
     },
     {
-      "number": 47,
+      "number": 46,
       "name": "viju TV1000 русское",
       "logo": "https://neonfork.github.io/Maytivi/vijmin.png",
       "category": "Kanal",
       "url": "http://185.121.1.163:8083/TV1000RusskoeKino/index.m3u8"
     },
     {
-      "number": 48,
+      "number": 47,
       "name": "viju Explore TV",
       "logo": "https://neonfork.github.io/Maytivi/vijex.png",
       "category": "Kanal",
       "url": "https://s.ontivi.net/mMmsd8wWfEJcvzAqoGG5Kw/109/1797550276/index.m3u8"
     },
     {
-      "number": 49,
+      "number": 48,
       "name": "viju Nature TV",
       "logo": "https://neonfork.github.io/Maytivi/vijnat.png",
       "category": "Kanal",
       "url": "https://s.viks.tv/1jysK5hFsLTXI-z4CSwPKQ/110/1797551554/index.m3u8"
     },
     {
-      "number": 50,
+      "number": 49,
       "name": "Домашний TV",
       "logo": "https://neonfork.github.io/Maytivi/domasniy.png",
       "category": "Kanal",
       "url": "https://s.ontivi.net/IIB3qNAdkb8mIy8zyh_b-A/561/1797554593/index.m3u8"
     },
     {
-      "number": 51,
+      "number": 50,
       "name": "ТВЦ",
       "logo": "https://neonfork.github.io/Maytivi/tevetse.png",
       "category": "Kanal",
       "url": "https://s.ontivi.net/LcvDjkFG9zqzaWPMEY-n1A/548/1797556070/index.m3u8"
     },
     {
-      "number": 52,
+      "number": 51,
       "name": "Кинопоказ TV",
       "logo": "https://neonfork.github.io/Maytivi/kinopokaz.png",
       "category": "Kanal",
       "url": "https://s.ontivi.net/2cc8sOloLNsiKANEL7nQyg/161/1797556898/index.m3u8"
     },
     {
-      "number": 53,
+      "number": 52,
       "name": "СТС TV",
       "logo": "https://neonfork.github.io/Maytivi/ctc.png",
       "category": "Kanal",
       "url": "http://31.148.5.241/kanal_13/index.m3u8"
     },
     {
-      "number": 54,
+      "number": 53,
       "name": "TV8",
       "logo": "https://neonfork.github.io/Maytivi/tv8.png",
       "category": "Kanal",
       "url": "https://yayin2.canlitv.fun/live/tv-8.stream/playlist.m3u8?hash=8129e9024ccda41023c1580eb594bff1"
     },
     {
-      "number": 55,
+      "number": 54,
       "name": "Show TV",
       "logo": "https://neonfork.github.io/Maytivi/show.png",
       "category": "Kanal",
       "url": "https://yayin2.canlitv.fun/live/showtv.stream/playlist.m3u8?hash=8129e9024ccda41023c1580eb594bff1"
     },
     {
-      "number": 56,
+      "number": 55,
       "name": "Star TV",
       "logo": "https://neonfork.github.io/Maytivi/star.png",
       "category": "Kanal",
       "url": "https://tr.canlitv.watch/cixo/p/cf7a81ea05fdacfe4b49.m3u8?u=aHR0cHM6Ly9kb2d1cy5kYWlvbmNkbi5uZXQvc3RhcnR2L3N0YXJ0dl83MjBwLm0zdTg_c2lnPThhNjc5OTUxMTM4ZjY4ZWM4ZmZkMzA5ZjUyZGI0NDE0JnNpZD04YmJhanVwcHM0bDEmYXBwPWEyMGFjNDFlLWJkYzMtNGFhMS05MzRkLTI2YjQ4NDQ4MGFjOSZjZT0z&k=61&y=1&i=0"
     },
     {
-      "number": 57,
+      "number": 56,
       "name": "Kanal7",
       "logo": "https://neonfork.github.io/Maytivi/kanal7.png",
       "category": "Kanal",
       "url": "https://kanal7-live.daioncdn.net/kanal7/kanal7_1080p.m3u8"
     },
     {
-      "number": 58,
+      "number": 57,
       "name": "ShowMax TV",
       "logo": "https://neonfork.github.io/Maytivi/showmax.png",
       "category": "Kanal",
       "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showmax/showmax_1080p.m3u8"
     },
     {
-      "number": 59,
+      "number": 58,
       "name": "NTV",
       "logo": "https://neonfork.github.io/Maytivi/ntvtr.png",
       "category": "Kanal",
-      "url": "https://dogusdyg-ntv.lg.mncdn.com/dogusdyg_ntv/live_1080p5000000kbps/index.m3u8?st=ybdCgaIFXxr9Xk5zTUKucw&e=1797717499"
+      "url": "https://dygvideo.dygdigital.com/live/hls/ntv4puhu?m3u8"
     },
     {
-      "number": 60,
-      "name": "Ə TV",
-      "logo": "https://neonfork.github.io/Maytivi/etv.png",
-      "category": "Kanal",
-      "url": "https://nue01-edge03.itdc.ge/maestro/index.m3u8?token=XCPRj-0GBoGkAEbCTE6KLUlOwN9hXUEGftFTJ6Eem7CEQifjzWJA0YfwNQQf6a1vHEuFZwLz54-QO72kZDkXZkQq2342lHwes5--wnrMNjrnTiGTJT7EJVssHVls1IxYzCA8Ajc35YaTLId9UYQMUydkHB0VvgYI1-HcDEVBDqOBWXCCPjjzbC_dnhrHg3BaBcqprTiu0dliIgkcgkkKiDKwoLV7tgu98v6U2Q6Uk_2Dms5EF94RO_kqnGGuNgit"
-    },
-    {
-      "number": 61,
+      "number": 59,
       "name": "Koza TV",
       "logo": "https://neonfork.github.io/Maytivi/koza.png",
       "category": "Kanal",
       "url": "https://sporio.tv/api/proxy?url=http://exchange.cdnrdn.com:9090/TR/kozatv-tr/index.m3u8?token=filbox_oztnvqmfK83KS"
     },
     {
-      "number": 62,
+      "number": 60,
       "name": "TV4",
       "logo": "https://neonfork.github.io/Maytivi/tv4.png",
       "category": "Kanal",
       "url": "https://tv4-live.lg.mncdn.com/tv4_turkmedya/live_1080p3000000kbps/index.m3u8?hash=8129e9024ccda41023c1580eb594bff1"
     },
     {
-      "number": 63,
+      "number": 61,
       "name": "TV2",
       "logo": "https://neonfork.github.io/Maytivi/tv2.png",
       "category": "Kanal",
       "url": "https://yayin2.canlitv.fun/live/teve2.stream/playlist.m3u8?hash=8129e9024ccda41023c1580eb594bff1"
     },
     {
-      "number": 64,
+      "number": 62,
       "name": "Beyaz TV",
       "logo": "https://neonfork.github.io/Maytivi/beyaz.png",
       "category": "Kanal",
       "url": "https://beyaztv-live.daioncdn.net/beyaztv/beyaztv.m3u8"
     },
     {
-      "number": 65,
+      "number": 63,
       "name": "TV8.5",
       "logo": "https://neonfork.github.io/Maytivi/tv8-5.png",
       "category": "Kanal",
       "url": "https://rkhubpaomb.turknet.ercdn.net/fwjkgpasof/tv8bucuk/tv8bucuk_1080p.m3u8"
     },
     {
-      "number": 66,
+      "number": 64,
       "name": "GZT TV",
       "logo": "https://neonfork.github.io/Maytivi/gzt.png",
       "category": "Kanal",
       "url": "https://gzttv-live.lg.mncdn.com/gzttv-live/gzttv/playlist.m3u8"
     },
     {
-      "number": 67,
+      "number": 65,
       "name": "TRT Türk",
       "logo": "https://neonfork.github.io/Maytivi/trtturk.png",
       "category": "Kanal",
       "url": "https://tv-trtturk.medya.trt.com.tr/master.m3u8"
     },
     {
-      "number": 68,
+      "number": 66,
       "name": "TRT Müzik",
       "logo": "https://neonfork.github.io/Maytivi/trtmuzik.png",
       "category": "Kanal",
       "url": "https://tv-trtmuzik.medya.trt.com.tr/master.m3u8"
     },
     {
-      "number": 69,
-      "name": "beIN Sports 1 TV",
-      "logo": "https://neonfork.github.io/Maytivi/bs1.png",
-      "category": "Kanal",
-      "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_1/index.m3u8"
-    },
-    {
-      "number": 70,
-      "name": "beIN Sports 2 TV",
-      "logo": "https://neonfork.github.io/Maytivi/bs2.png",
-      "category": "Kanal",
-      "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_2/index.m3u8"
-    },
-    {
-      "number": 71,
-      "name": "beIN Sports 3 TV",
-      "logo": "https://neonfork.github.io/Maytivi/bs3.png",
-      "category": "Kanal",
-      "url": "http://edge01.cdn.omxx.net/live/tr/tr/unit/beIN_Sports_3/index.m3u8"
-    },
-    {
-      "number": 72,
+      "number": 67,
       "name": "KRT",
       "logo": "https://neonfork.github.io/Maytivi/krttv.png",
       "category": "Kanal",
       "url": "https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/krthd.m3u8"
     },
     {
-      "number": 73,
+      "number": 68,
       "name": "Show Turk TV",
       "logo": "https://neonfork.github.io/Maytivi/sovturk.png",
       "category": "Kanal",
       "url": "https://rmtftbjlne.turknet.ercdn.net/bpeytmnqyp/showturk/showturk.m3u8"
     },
     {
-      "number": 74,
+      "number": 69,
       "name": "TRT Kurdî",
       "logo": "https://neonfork.github.io/Maytivi/trtkurd.png",
       "category": "Kanal",
       "url": "https://tv-trtkurdi.medya.trt.com.tr/master.m3u8"
     },
     {
-      "number": 75,
+      "number": 70,
       "name": "TRT Çocuk",
       "logo": "https://neonfork.github.io/Maytivi/trtcocuk.png",
       "category": "Kanal",
       "url": "https://tv-trtcocuk.medya.trt.com.tr/master.m3u8"
     },
     {
-      "number": 76,
+      "number": 71,
       "name": "Flash TV",
       "logo": "https://neonfork.github.io/Maytivi/flash.png",
       "category": "Kanal",
       "url": "https://b01c02nl.mediatriple.net/videoonlylive/mtyycglqauzjhlive/broadcast_67c053c48829f.smil/playlist.m3u8"
     },
     {
-      "number": 77,
+      "number": 72,
       "name": "Zəhra TV",
       "logo": "https://neonfork.github.io/Maytivi/zehra.png",
       "category": "Kanal",
       "url": "https://ak.imamhussein.live/alzahratvlive/alzahra.smil/playlist.m3u8"
     },
     {
-      "number": 78,
+      "number": 73,
       "name": "Şou Plus TV",
       "logo": "https://neonfork.github.io/Maytivi/sou+.png",
       "category": "Kanal",
       "url": "https://rtmp.showplus.tv/hls/myshow.m3u8"
     },
     {
-      "number": 79,
+      "number": 74,
       "name": "КВН ТВ",
       "logo": "https://neonfork.github.io/Maytivi/kvn.png",
       "category": "Kanal",
