@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22",
+  "updatedAt": "2026-12-24",
   "channels": [
     {
       "number": 1,
@@ -13,7 +13,7 @@
       "name": "Xəzər TV",
       "logo": "https://neonfork.github.io/Maytivi/xezer.png",
       "category": "Kanal",
-      "url": "https://operativmm.az/tvs/xezer/stream/stream.m3u8"
+      "url": "https://yayin2.canlitv.fun/live/xezertv.stream/playlist.m3u8?hash=8129e9024ccda41023c1580eb594bff1"
     },
     {
       "number": 3,
